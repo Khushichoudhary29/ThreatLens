@@ -1,0 +1,14 @@
+2024-11-20 10:45:32 INFO User login successful
+2024-11-20 10:46:01 INFO File accessed: report.pdf
+2024-11-20 10:46:45 WARN Disk usage at 85%
+2024-11-20 10:47:10 INFO User logout
+2024-11-20 10:48:02 ERROR Failed login attempt
+2024-11-20 10:48:05 ERROR Failed login attempt
+2024-11-20 10:48:08 ERROR Failed login attempt
+2024-11-20 10:49:12 INFO User login successful
+2024-11-20 10:50:55 WARN Unusual network activity detected
+2024-11-20 10:52:01 INFO Scheduled backup completed
+2024-11-20 10:55:42 ERROR Database connection timeout
+2024-11-20 10:56:00 ERROR Database connection timeout
+2024-11-20 10:56:20 ERROR Database connection timeout
+2024-11-20 10:57:10 INFO System health check passed
