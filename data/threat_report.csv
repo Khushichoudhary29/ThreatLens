@@ -1,0 +1,15 @@
+timestamp,level,message,severity,time_diff,message_freq,error_flag,error_rolling,anomaly,anomaly_score,risk_level,explanation
+2024-11-20 10:55:42,ERROR,Database connection timeout,2,221.0,3,1,1.0,1,-0.07110962068678062,Medium,Repeated log message
+2024-11-20 10:50:55,WARN,Unusual network activity detected,1,103.0,1,0,1.0,1,-0.02310412641860371,Low,Normal behavior
+2024-11-20 10:45:32,INFO,User login successful,0,0.0,2,0,0.0,1,-0.018324237677852295,Low,"Repeated log message, Unusual activity burst"
+2024-11-20 10:49:12,INFO,User login successful,0,64.0,2,0,2.0,0,0.012216158451901493,Low,"Multiple recent errors, Repeated log message"
+2024-11-20 10:46:45,WARN,Disk usage at 85%,1,44.0,1,0,0.0,0,0.021460858929247317,Low,Normal behavior
+2024-11-20 10:57:10,INFO,System health check passed,0,50.0,1,0,2.0,0,0.032453860473748875,Low,Multiple recent errors
+2024-11-20 10:48:02,ERROR,Failed login attempt,2,52.0,3,1,1.0,0,0.04263915307619737,Low,Repeated log message
+2024-11-20 10:48:08,ERROR,Failed login attempt,2,3.0,3,1,3.0,0,0.04954753783613686,Low,"Multiple recent errors, Repeated log message"
+2024-11-20 10:56:20,ERROR,Database connection timeout,2,20.0,3,1,3.0,0,0.054504580337276065,Low,"Multiple recent errors, Repeated log message"
+2024-11-20 10:52:01,INFO,Scheduled backup completed,0,66.0,1,0,0.0,0,0.05566005090148718,Low,Normal behavior
+2024-11-20 10:48:05,ERROR,Failed login attempt,2,3.0,3,1,2.0,0,0.09092703678788061,Low,"Multiple recent errors, Repeated log message"
+2024-11-20 10:47:10,INFO,User logout,0,25.0,1,0,0.0,0,0.09471368033231536,Low,Normal behavior
+2024-11-20 10:56:00,ERROR,Database connection timeout,2,18.0,3,1,2.0,0,0.09956694591328286,Low,"Multiple recent errors, Repeated log message"
+2024-11-20 10:46:01,INFO,File accessed: report.pdf,0,29.0,1,0,0.0,0,0.1004125848109495,Low,Normal behavior
